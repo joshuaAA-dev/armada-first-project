@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua Alexis Armada | BSIT Student from Roxas City</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header id="home" class="card-bg">
+        <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2 px-6 py-4">
+            <a href="#home" class="heading-font text-xl font-bold">Joshua Armada</a>
+            <nav class="flex flex-wrap gap-4 text-sm md:text-base muted-text">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#video" class="nav-link">Video</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#exhibit" class="nav-link">Exhibit</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-10 px-6 py-16">
+        <div class="flex-1 text-center md:text-left">
+            <p class="heading-font text-lg muted-text">Joshua Alexis Armada</p>
+            <h1 class="heading-font text-4xl md:text-6xl font-bold mt-2">Hi, I'm Joshua!</h1>
+            <p class="heading-font text-xl md:text-2xl purple-text mt-3">BSIT Student from Roxas City</p>
+            <p class="muted-text mt-4">I turn what I learn in HTML and CSS into interactive websites inspired by the
+                things I enjoy.</p>
+            <div class="flex flex-col sm:flex-row sm:justify-center md:justify-start gap-3 mt-8">
+                <a href="#projects"
+                    class="purple-bg px-6 py-3 rounded-full font-semibold text-center transition">Explore My Work</a>
+                <a href="#contact"
+                    class="outline-button border-2 purple-border px-6 py-3 rounded-full font-semibold text-center transition">Get
+                    In Touch</a>
+            </div>
+        </div>
+        <img src="images/profile.jpg" alt="Profile photo of Joshua Alexis Armada"
+            class="w-64 h-80 object-cover rounded-xl border-2 purple-border card-bg">
+    </section>
+
+    <section id="video" class="px-6 py-16">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="heading-font text-3xl font-bold">Video Introduction</h2>
+            <p class="muted-text mt-2 mb-8">In this 30-second video, I introduce myself and share what my project is about.</p>
+            <video src="videos/intro.mp4" controls class="w-full rounded-xl border-2 purple-border card-bg"></video>
+        </div>
+    </section>
+
+    <section id="about" class="px-6 py-16">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="heading-font text-3xl font-bold text-center">About Me</h2>
+            <div class="card-bg rounded-xl p-6 mt-8">
+                <p class="muted-text">I'm an Information Technology student from Roxas City, Philippines, with an
+                    interest in web development and creating websites.</p>
+                <p class="muted-text mt-4">I first became interested in web development through a school activity that
+                    introduced me to HTML and CSS. What started as a class requirement gradually became something I
+                    wanted to understand and explore further. I began learning how to structure webpages, style their
+                    appearance, and eventually experiment with Tailwind CSS and other technologies.</p>
+                <p class="muted-text mt-4">I'm motivated by the opportunity to turn what I learn into something I can
+                    actually build and use. Outside academics, I also enjoy anime, music, and gaming, which give me
+                    inspiration and creative ideas. As I continue my journey in IT, I want to improve my skills, gain
+                    more experience, and become more confident in what I create.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="px-6 py-16">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="heading-font text-3xl font-bold text-center">Skills & Tools</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+
+                <div class="card-bg border card-border card-hover-purple rounded-xl p-6 transition">
+                    <h3 class="heading-font text-xl font-bold purple-text">Front-end</h3>
+                    <div class="flex items-center gap-3 mt-4">
+                        <img src="images/html.png" alt="HTML5 logo"
+                            class="w-12 h-12 object-contain bg-white rounded-lg p-1">
+                        <p class="text-sm muted-text">HTML: Basic web development.</p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-4">
+                        <img src="images/css.png" alt="CSS3 logo"
+                            class="w-12 h-12 object-contain bg-white rounded-lg p-1">
+                        <p class="text-sm muted-text">CSS: Styling and designing web pages.</p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-4">
+                        <img src="images/tailwind.png" alt="Tailwind CSS logo"
+                            class="w-12 h-12 object-contain bg-white rounded-lg p-1">
+                        <p class="text-sm muted-text">Tailwind CSS: Used to style this website.</p>
+                    </div>
+                </div>
+
+                <div class="card-bg border card-border card-hover-blue rounded-xl p-6 transition">
+                    <h3 class="heading-font text-xl font-bold blue-text">Design & Creative Tools</h3>
+                    <div class="flex items-center gap-3 mt-4">
+                        <img src="images/canva.png" alt="Canva logo"
+                            class="w-12 h-12 object-contain bg-white rounded-lg p-1">
+                        <p class="text-sm muted-text">Canva: Editing pictures and creating designs.</p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-4">
+                        <img src="images/capcut.png" alt="CapCut logo"
+                            class="w-12 h-12 object-contain bg-white rounded-lg p-1">
+                        <p class="text-sm muted-text">CapCut: Video editing.</p>
+                    </div>
+                </div>
+
+            </div>
+            <p class="muted-text text-center max-w-2xl mx-auto mt-10">I'm still learning and improving my skills through
+                practice and personal projects. I'm also open to exploring new tools and technologies as I continue my
+                journey as an IT student.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="px-6 py-16">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="heading-font text-3xl font-bold text-center">My Projects</h2>
+            <p class="muted-text text-center mt-2">Here are some of the projects I've worked on while learning and
+                exploring technology.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+
+                <div class="card-bg border card-border card-hover-purple rounded-xl transition">
+                    <img src="images/business-card.png"
+                        alt="Screenshot of the Business Card project: a black and gold digital card with a profile picture and contact details"
+                        class="w-full h-44 object-cover rounded-t-xl">
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold">Business Card</h3>
+                        <p class="text-sm purple-text mt-1">Project type: Individual project</p>
+                        <p class="text-sm muted-text mt-3">A personal digital business card that presents my profile and
+                            contact information in a professional and organized way. It includes a profile picture,
+                            personal introduction, contact details, and social media links, styled in black and gold
+                            with subtle hover effects.</p>
+                        <p class="text-sm muted-text mt-3">Technologies: HTML, CSS</p>
+                        <p class="text-sm muted-text mt-3">My role: UI Designer & Frontend Developer</p>
+                    </div>
+                </div>
+
+                <div class="card-bg border card-border card-hover-purple rounded-xl transition">
+                    <img src="images/photo-gallery.png"
+                        alt="Screenshot of the Re:Zero Photo Gallery project showing anime characters in a grid of different sized pictures"
+                        class="w-full h-44 object-cover rounded-t-xl">
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold">Photo Gallery</h3>
+                        <p class="text-sm purple-text mt-1">Project type: Individual project</p>
+                        <p class="text-sm muted-text mt-3">An anime-themed photo gallery inspired by Re:Zero that
+                            showcases characters and scenes in a visually engaging layout. It uses CSS Grid and Flexbox
+                            for images of different sizes, with captions, overlapping elements, and hover transitions
+                            that show my understanding of CSS layouts and image positioning.</p>
+                        <p class="text-sm muted-text mt-3">Technologies: HTML, CSS</p>
+                        <p class="text-sm muted-text mt-3">My role: UI Designer & Frontend Developer</p>
+                    </div>
+                </div>
+
+                <div class="card-bg border card-border card-hover-blue rounded-xl transition">
+                    <img src="images/solvitur.png" alt="Screenshot of the SolvitUr login screen"
+                        class="w-full h-44 object-cover rounded-t-xl">
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold">SolvitUr</h3>
+                        <p class="text-sm blue-text mt-1">Project type: Group project</p>
+                        <p class="text-sm muted-text mt-3">SolvitUr is a Smart Campus IT Service Management System where
+                            students submit and track IT support tickets. It features a Tier 0 AI assistant, RPA-based
+                            appointment booking, and an IT agent workspace, with a focus on data privacy and security.
+                        </p>
+                        <p class="text-sm muted-text mt-3">Technologies: Figma (UI/UX Design and Prototyping)</p>
+                        <p class="text-sm muted-text mt-3">My role: Compliance & Security Auditor, reviewing security
+                            requirements, data privacy, and compliance risks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="px-6 py-16">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="heading-font text-3xl font-bold">Let's Connect!</h2>
+            <p class="muted-text mt-2">Have a question or want to connect? Feel free to reach out!</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 text-left">
+
+                <div class="card-bg rounded-xl p-6">
+                    <h3 class="heading-font text-xl font-bold">Email</h3>
+                    <a href="mailto:joshuadarkzee@gmail.com"
+                        class="nav-link blue-text text-sm">joshuadarkzee@gmail.com</a>
+                </div>
+
+                <div class="card-bg rounded-xl p-6">
+                    <h3 class="heading-font text-xl font-bold">Facebook</h3>
+                    <a href="https://www.facebook.com/joshua.armada.948" target="_blank"
+                        class="nav-link blue-text text-sm">facebook.com/joshua.armada.948</a>
+                </div>
+
+            </div>
+            <p class="heading-font text-xl mt-10">Thank you for visiting my portfolio!</p>
+        </div>
+    </section>
+
+    <section id="exhibit" class="px-6 py-16">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="heading-font text-3xl font-bold text-center">Exhibit Visit</h2>
+            <p class="muted-text text-center mt-2">My proof of attendance at the 3rd year final projects exhibit on
+                December 7, 2026.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+
+                <div class="card-bg border card-border card-hover-purple rounded-xl transition">
+                    <img src="images/exhibit-1.jpg"
+                        alt="Me trying out a zombie survival game on a laptop at the exhibit"
+                        class="w-full h-64 object-contain rounded-t-xl">
+                    <div class="p-6">
+                        <p class="text-sm muted-text">Trying out a zombie survival game at the exhibit.</p>
+                    </div>
+                </div>
+
+                <div class="card-bg border card-border card-hover-purple rounded-xl transition">
+                    <img src="images/exhibit-2.jpg"
+                        alt="A selfie of me with my group inside the computer lab during the exhibit"
+                        class="w-full h-64 object-contain rounded-t-xl">
+                    <div class="p-6">
+                        <p class="text-sm muted-text">Exploring the third-year students creative projects with my group.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card-bg border card-border card-hover-blue rounded-xl transition">
+                    <img src="images/exhibit-3.jpg" alt="A group selfie with third-year IT students in the computer lab"
+                        class="w-full h-64 object-contain rounded-t-xl">
+                    <div class="p-6">
+                        <p class="text-sm muted-text">Capturing memories with the third-year IT students.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="max-w-3xl mx-auto card-bg rounded-xl p-6 mt-8">
+                <h3 class="heading-font text-xl font-bold purple-text">My Exhibit Story</h3>
+                <p class="muted-text mt-3">During our exhibit visit, we had the opportunity to explore and try different
+                    projects created by the third-year IT students. The project I enjoyed the most was Pokémon Face Scan
+                    Battle, created by a group named BANFANBENG, a game inspired by Pokémon battles where players use
+                    their Pokémon's abilities to defeat their opponents. I got to play it with my friend, and we both
+                    used hand gestures to control our Pokémon and activate their abilities. What made this project
+                    unique was its 1v1 battle feature, which allowed us to compete directly against each other. I was
+                    surprised by how facial recognition and hand gestures could be combined to create an interactive
+                    gaming experience. I also realized how creative programming can be when used to develop games with
+                    unique features. When I reach third year, I would probably like to build a two-player game inspired
+                    by Pokémon Face Scan Battle, or perhaps a multiplayer game inspired by other games but with my own
+                    original features, mechanics, and ideas.</p>
+            </div>
+
+        </div> 
+    </section>
+
+    <footer class="card-bg px-6 py-8">
+        <div
+            class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-2 text-center text-sm muted-text">
+            <div>
+                <p class="heading-font text-base">Joshua Alexis Armada</p>
+                <p>BSIT Student from Roxas City</p>
+            </div>
+            <p>© 2026 Joshua Alexis Armada. All rights reserved.</p>
+            <a href="#home" class="nav-link">Back to Top</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

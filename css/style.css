@@ -1,0 +1,26 @@
+
+body {
+    background-color: #0B0B14;
+    color: #F8FAFC;
+    font-family: "Inter", sans-serif;
+}
+
+.heading-font {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.card-bg { background-color: #17172A; }
+.purple-bg { background-color: #8B5CF6; }
+
+.muted-text { color: #A1A1B5; }
+.purple-text { color: #A78BFA; }
+.blue-text { color: #3B82F6; }
+
+.card-border { border-color: #17172A; }
+.purple-border { border-color: #8B5CF6; }
+
+.nav-link:hover { color: #F8FAFC; }
+.purple-bg:hover { background-color: #3B82F6; }
+.outline-button:hover { background-color: #17172A; }
+.card-hover-purple:hover { border-color: #8B5CF6; }
+.card-hover-blue:hover { border-color: #3B82F6; }
